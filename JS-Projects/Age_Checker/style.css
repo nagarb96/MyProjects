@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.container {
+  width: 400px;
+  padding: 50px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  background-color: aliceblue;
+  border-radius: 10px;
+  justify-content: center;
+  text-align: center;
+  border: 1px solid #ccc;
+}
+.container input {
+    padding: 6px 10px;
+    border-radius: 5px;
+    border: 0.3px solid #ccc;
+}
+.container button {
+  padding: 10px 20px;
+  background-color: rgb(29, 133, 29);
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+}
+#error {
+  color: red;
+}
