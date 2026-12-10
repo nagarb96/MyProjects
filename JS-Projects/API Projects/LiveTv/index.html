@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live TV</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>Live <span>TV</span></header>
+    <div class="player-box">
+        <video id="video-player" controls playsinline></video>
+        <div class="now-playing" id="nowplaying">Select Any Channel</div>
+        <div class="status" id="status"></div>
+    </div>
+    <div class="controls">
+        <input type="search" id="search" placeholder="Search Channel">
+        <select id="category">
+            <option value="">All Categories</option>
+        </select>
+        <div class="count" id="count">Channels loaded: 0</div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <button class="load-more" id="loadmore" hidden>Load More</button>
+    <script src="script.js"></script>
+</body>
+</html>

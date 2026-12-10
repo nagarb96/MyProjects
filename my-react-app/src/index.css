@@ -1,0 +1,49 @@
+ :root {
+    /* Colors */
+    --primary: #000000;        /* Pure Black */
+    --secondary: #1a1a1a;      /* Dark Black */
+    --accent: #ffffff;         /* White */
+    --bg-light: #ffffff;       /* White Background */
+    --bg-gray: #f5f5f5;        /* Light Gray sections */
+    --bg-dark: #111111;        /* Dark sections */
+    --bg-dark-gray : #646464;     /* Dark Gray */
+    --primary-opacity: rgba(0, 0, 0, 0.9);
+    
+    /* Text Colors */
+    --text-dark: #111111;      /* Main text */
+    --text-gray: #555555;      /* Subtext */
+    --text-light: #ffffff;     /* White text */
+    
+    /* Border */
+    --border: #e0e0e0;         /* Light border */
+    
+    /* Typography */
+    --font-main: 'Poppins', sans-serif;
+    
+    /* Font Sizes */
+    --text-sm: 0.768rem;    /* 14px */
+    --text-base: 1rem;      /* 16px */
+    --text-md: 1.25rem;     /* 20px */
+    --text-lg: 1.75rem;     /* 28px */
+    --text-xl: 2.5rem;      /* 40px */
+    --text-xxl: 3.5rem;     /* 56px */
+    
+    /* Spacing */
+    --section-padding: 100px 0;
+    --container-width: 1280px;
+    }
+    * {
+        margin: 0;  
+        padding: 0;
+        box-sizing: border-box;
+    }    
+    body {
+        font-family: var(--font-main);
+    }
+    .container {
+        max-width: var(--container-width);
+        width: 100%;
+        margin: 0 auto;
+        padding: 0 40px;       
+    }
+

@@ -585,6 +585,20 @@
           },true)
         </script>
 
+        <div class="printPage">
+          <button id="print">Print Page</button>
+        </div>
+        <script>
+          let print = document.getElementById("print");
+
+          print.addEventListener("click",() => {
+            printPage();
+          });
+
+          function printPage(){
+            window.print();
+          }
+        </script>
 
       <!-- Add Before of the div end if you want same alignment -->
     </div>

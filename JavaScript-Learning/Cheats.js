@@ -1379,7 +1379,7 @@ let users = [
 let allUsers = users.map(user => user.name);
 console.log(allUsers);
 
-// lets print all prices
+// lets print only price from the array of objects using map() method.
 let products = [
   { name: "Mobile", price: 15000 },
   { name: "Laptop", price: 50000 },
@@ -1828,3 +1828,81 @@ console.log(checkAge(age));
         for (let i = 0; i < 10; i++) {
     console.log(Math.floor(Math.random() * 10) + 1);
 }
+
+
+// Display Current Date and Time in JavaScript
+// Write a JavaScript program to display the current day and time in the following format.  
+// Sample Output : Today is : Tuesday.
+// Current time is : 10 PM : 30 : 38
+
+let today = new Date();
+let day = today.getDay();
+var dayList = ["Sunday","Monday","Tuesday","Wednesday ","Thursday","Friday","Saturday"];
+console.log("Today is " + dayList[day] +".");
+
+let hour = today.getHours();
+let minutes = today.getMinutes();
+let seconds = today.getSeconds();
+
+let prepand = (hour >= 12)?"PM":"AM";
+hour =(hour >= 12)? hour -12 :hour;
+if(hour === 0 && prepend === "PM"){
+  if(minutes === 0 && seconds === 0){
+    hour=12;
+    prepand="NOON"
+  }
+  else{
+    hour=12;
+    prepand="PM";
+  }
+}
+if(hour===0 && prepand === "AM"){
+  if(minutes===0 && seconds === 0){
+    hour = 12;
+    prepand = "Midnight";
+  }
+  else{
+    hour = 12;
+    prepand = "AM";
+  }
+}
+console.log("Current Time :" +hour + " " +prepand + " : " + minutes + " : " + seconds );
+
+
+// print date with different format
+
+let today = new Date();
+
+let dd = today.getDate();
+let mm = today.getMonth()+1;
+let yyyy = today.getFullYear();
+
+let monthList = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+
+if(dd<10){
+  dd=`0 ${dd}`;
+}
+if(mm<10){
+  mm=`0 ${mm}`;
+}
+
+today = mm+"-"+dd+"-"+yyyy;
+console.log(today);
+today = mm+'/'+dd+'/'+yyyy;
+console.log(today);
+today = dd+'-'+monthList[Number(mm)-1]+'-'+yyyy;
+console.log(today);
+today = dd+'/'+mm+'/'+yyyy;
+console.log(today);
+
+
+let products = [
+    { name: "Headphones", price: 1499 },
+    { name: "Smartwatch", price: 2499 },
+    { name: "Keyboard", price: 999 }
+];
+
+products.forEach((product) => {
+    console.log(product.name, product.price);
+});
+
