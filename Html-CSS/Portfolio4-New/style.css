@@ -104,7 +104,7 @@
      .logo img {
         width: 100%;
         max-width: 200px;
-        max-height: 70px ;
+        max-height: 60px ;
         object-fit: cover;
         object-position: center center;
      }
@@ -861,7 +861,7 @@
 }
 .hobbies-section .section-heading p {
     margin-top: 10px;
-    color: var(--bg-dark-gray);
+    color: var(--text-light);
 }
 .hobbies-grid {
     display: grid;
@@ -997,7 +997,7 @@
 }
 
 /* Right Form */
-.contact-form {
+.contact-form form{
     display: flex;
     flex-direction: column;
     gap: 15px;
@@ -1081,11 +1081,9 @@
     margin-bottom: 12px;
     font-size: 32px;
     font-weight: 700;
-    color: #171717;
 }
 
 .section-heading p {
-    color: #666;
     font-size: 15px;
     line-height: 1.7;
 }
